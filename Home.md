@@ -30,6 +30,11 @@ Chrome でしか動作しません。
 1. ２番
 1. ３番
   
+|果物|乗り物|
+|---|---|
+|リンゴ|飛行機|
+|バナナ|車|
+  
 [ニコニコ動画](http://www.nicovideo.jp)
   
 ![http://res.nimg.jp/img/user/thumb/blank_s.jpg](http://res.nimg.jp/img/user/thumb/blank_s.jpg)
